@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rk_background">#07111F</color>
+    <color name="rk_surface">#101C2E</color>
+    <color name="rk_surface_high">#15243A</color>
+    <color name="rk_surface_soft">#0C1728</color>
+    <color name="rk_border">#263750</color>
+    <color name="rk_primary">#8AB4F8</color>
+    <color name="rk_primary_container">#173A70</color>
+    <color name="rk_teal">#2DD4BF</color>
+    <color name="rk_teal_container">#113D3B</color>
+    <color name="rk_warning">#F9AB55</color>
+    <color name="rk_error">#FF8A80</color>
+    <color name="rk_text">#F3F7FF</color>
+    <color name="rk_text_muted">#A7B4C8</color>
+    <color name="rk_text_faint">#718096</color>
+</resources>
+

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReKonek" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/rk_primary</item>
+        <item name="colorOnPrimary">@color/rk_background</item>
+        <item name="colorPrimaryContainer">@color/rk_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/rk_text</item>
+        <item name="colorSecondary">@color/rk_teal</item>
+        <item name="colorOnSecondary">@color/rk_background</item>
+        <item name="colorSecondaryContainer">@color/rk_teal_container</item>
+        <item name="colorSurface">@color/rk_surface</item>
+        <item name="colorSurfaceVariant">@color/rk_surface_high</item>
+        <item name="colorOnSurface">@color/rk_text</item>
+        <item name="colorOnSurfaceVariant">@color/rk_text_muted</item>
+        <item name="colorOutline">@color/rk_border</item>
+        <item name="android:colorAccent">@color/rk_primary</item>
+        <item name="android:windowBackground">@color/rk_background</item>
+        <item name="android:statusBarColor">@color/rk_background</item>
+        <item name="android:navigationBarColor">@color/rk_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
+
